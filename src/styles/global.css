@@ -1,0 +1,211 @@
+/* Renkler logodan ve Instagram görsellerinden alındı */
+:root {
+  --cream: #f5efe3;
+  --paper: #ede3cf;
+  --paper-deep: #e3d5ba;
+  --ink: #3f3428;
+  --ink-soft: #6b5d4d;
+  --clay: #c3643a;
+  --caramel: #c07a3e;
+  --olive: #6e7f4b;
+  --olive-soft: #a9b78a;
+  --mustard: #d4a23a;
+  --navy: #2f4e8c;
+  --white: #fffdf8;
+
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  --radius: 22px;
+  --shadow: 0 18px 40px -18px rgba(63, 52, 40, 0.35);
+  --shadow-lg: 0 30px 70px -25px rgba(63, 52, 40, 0.45);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: clamp(16px, 4vw, 48px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--cream);
+  /* Kağıt dokusu */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .18 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.08;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: var(--mustard);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px dashed var(--navy);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(1200px, 100% - var(--gutter) * 2);
+  margin-inline: auto;
+}
+
+.hand {
+  font-family: var(--font-hand);
+  font-weight: 700;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-hand);
+  font-size: 1.6rem;
+  color: var(--caramel);
+  line-height: 1;
+}
+.eyebrow::before {
+  content: '';
+  width: 34px;
+  border-top: 2px dashed currentColor;
+}
+
+.section-title {
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  color: var(--olive);
+}
+.section-title em {
+  font-style: normal;
+  color: var(--caramel);
+}
+
+/* Butonlar */
+.btn {
+  --bg: var(--ink);
+  --fg: var(--cream);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.02rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), background 0.3s;
+  box-shadow: 0 10px 24px -12px rgba(63, 52, 40, 0.6);
+}
+.btn::after {
+  /* dikiş çizgisi */
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: inherit;
+  border: 1.5px dashed color-mix(in srgb, var(--fg) 45%, transparent);
+  pointer-events: none;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 30px -14px rgba(63, 52, 40, 0.6);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.btn-clay {
+  --bg: var(--clay);
+  --fg: var(--white);
+}
+.btn-olive {
+  --bg: var(--olive);
+  --fg: var(--white);
+}
+.btn-ghost {
+  --bg: transparent;
+  --fg: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.btn-ghost::after {
+  display: none;
+}
+.btn-sm {
+  padding: 10px 18px;
+  font-size: 0.92rem;
+}
+
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
