@@ -43,6 +43,7 @@ update public.products set title = 'Bambu Ayna & Duvar Süsleri', description = 
 update public.products set title = 'Dantel Kenarlı Runner', description = 'Duck kumaştan, geometrik dantel kenarlı uzun masa runnerı.' where title in ('Dantel Kenarlı Runner', 'Dantel Kenarlı Runner');
 update public.products set title = 'Fırfırlı Dikiş Makinesi Örtüsü', description = 'Duck kumaştan, zikzak şerit ve pilili fırfır kenarlı dikiş makinesi örtüsü.' where title in ('Fırfırlı Dikiş Makinesi Örtüsü', 'Fırfırlı Dikiş Makinesi Örtüsü');
 update public.products set title = 'Fırfırlı Ekose Runner', description = 'Gardenya kumaş üzerine pilili ekose fırfırlar ve renkli boncuklarla masa runnerı.' where title in ('Fırfırlı Ekose Runner', 'Fırfırlı Ekose Runner');
+update public.products set title = 'Su Dalgası Lacivert Çanta', description = 'Lacivert ve beyaz makreme ipinden su dalgası desenli örgü; zincir askılı geniş çanta.' where title in ('Lacivert Dalgalı Omuz Çantası', 'Su Dalgası Lacivert Çanta');
 
 -- Burgulu kulplar görünsün diye yeniden kırpılmış fotoğraflar
 update public.products set images = array['/products/burgulu-kulplu-sepet-1.webp', '/products/burgulu-kulplu-sepet-2.webp'] where title = 'Burgulu Kulplu Kordon Sepet';

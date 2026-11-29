@@ -42,7 +42,7 @@ yeni (title, description, category, images, ord) as (values
   ('Fırfırlı Dikiş Makinesi Örtüsü', 'Duck kumaştan, zikzak şerit ve pilili fırfır kenarlı dikiş makinesi örtüsü.', 'dekor', array['/products/firfirli-makine-ortusu-1.webp'], 24),
   ('Su Dalgası Bordo Çanta', 'Bordo ve krem makreme ipinden su dalgası desenli örgü; zincir ve boncuk süslü askı.', 'canta', array['/products/bordo-dalgali-canta-1.webp'], 23),
   ('Sarı Fırfırlı Bebek Hırkası', 'Yakalı, düğmeli ve dalga desenli fırfır etekli sarı örgü bebek hırkası.', 'orgu', array['/products/sari-firfirli-bebek-elbisesi-1.webp'], 22),
-  ('Lacivert Dalgalı Omuz Çantası', 'Lacivert ve beyaz dalgalarla deniz esintili, zincir askılı geniş çanta.', 'canta', array['/products/lacivert-dalgali-canta-1.webp'], 21),
+  ('Su Dalgası Lacivert Çanta', 'Lacivert ve beyaz makreme ipinden su dalgası desenli örgü; zincir askılı geniş çanta.', 'canta', array['/products/lacivert-dalgali-canta-1.webp'], 21),
   ('Krem & Mint Bebek Tulumu', 'Krem fırfırlı üst ve mint alttan oluşan, tek parça örgü bebek tulumu.', 'orgu', array['/products/krem-mint-bebek-takimi-1.webp'], 20),
   ('Kiremit File Çanta', 'Kiremit rengi rafya ipten file örgü, dalgalı ağız ve kalın altın rengi zincir sap.', 'canta', array['/products/kahverengi-file-canta-1.webp'], 19),
   ('Çiçekli Örgü Saç Bandanası', 'Bej file örgü üçgen bandana; kenarında lila ve beyaz örgü çiçekler.', 'orgu', array['/products/cicekli-sac-bandanasi-1.webp'], 18),
