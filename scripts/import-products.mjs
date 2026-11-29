@@ -85,7 +85,8 @@ const ITEMS = [
     'Krem fırfırlı hırka ve mint pantolondan oluşan örgü bebek takımı.'],
   ['cicekli-sac-bandanasi', 'Çiçekli Örgü Saç Bandanası', 'orgu', ['SAC-BANDANASI.jpeg'],
     'Bej file örgü üçgen bandana; kenarında lila ve beyaz örgü çiçekler.'],
-  ['motif-kenarli-orgu-sal', 'Punch Yastık Seti', 'yastik', [WA('11-29 at 23.46.01')],
+  ['motif-kenarli-orgu-sal', 'Punch Yastık Seti', 'yastik',
+    [{ file: WA('11-29 at 23.46.01'), crop: [0, 0.42, 0.3, 0.5] }, { file: WA('11-29 at 23.46.01'), crop: [0.7, 0.45, 0.3, 0.55] }, WA('11-29 at 23.46.01')],
     'Gökkuşağı, güneş ve yaprak motifli punch yastıklar; yanında çiçek işlemeli yastık ve motif kenarlı örgü şal.'],
 
   // Punch
@@ -132,11 +133,19 @@ const EXTRA_PHOTOS = [['Lale Desenli Bebek Yeleği', 'bebek-yelegi-lale', 'bebek
 
 mkdirSync(OUT, { recursive: true })
 
-async function toWebp(file, name) {
+// Fotoğraf { file, crop: [sol, üst, genişlik, yükseklik] } (oranlar 0–1) olarak verilirse o bölge kırpılır.
+// Yatay fotoğraflarda kartın dikey kırpımına girmeyen detayları kapağa almak için.
+async function toWebp(entry, name) {
+  const { file, crop } = typeof entry === 'string' ? { file: entry } : entry
   const src = join(SRC, file)
   if (!existsSync(src)) throw new Error(`Bulunamadı: ${src}`)
-  await sharp(src)
-    .rotate()
+  let img = sharp(await sharp(src).rotate().toBuffer())
+  if (crop) {
+    const { width: W, height: H } = await img.metadata()
+    const [l, t, w, h] = crop
+    img = img.extract({ left: Math.round(W * l), top: Math.round(H * t), width: Math.round(W * w), height: Math.round(H * h) })
+  }
+  await img
     .resize({ width: 1400, height: 1400, fit: 'inside', withoutEnlargement: true })
     .webp({ quality: 80 })
     .toFile(join(OUT, `${name}.webp`))
