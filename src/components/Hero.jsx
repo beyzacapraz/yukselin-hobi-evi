@@ -128,7 +128,7 @@ export default function Hero({ products, onOpen }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1 }}
         >
-          Çantalar, punch işleri, nakışlar, bebek yelekleri, sepetler ve şapkalar — hepsi tek tek, elde ve sevgiyle hazırlanıyor.
+          Çantalar, örgü işleri, punch, nakış, yastıklar ve sepetler. Hepsi tek tek, elde ve sevgiyle hazırlanıyor.
         </motion.p>
         <motion.div
           className="hero-actions"

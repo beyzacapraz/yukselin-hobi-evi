@@ -1,0 +1,50 @@
+-- Ürün adı ve açıklama düzeltmeleri (malzeme bilgileri). Supabase > SQL Editor'da bir kez çalıştırın.
+begin;
+
+update public.products set title = 'Ahşap Burslu Pudra Çanta', description = 'Pudra tonlu rafya ipten balıksırtı örgü; ahşap burslu ağız ve renkli zincir askı.' where title in ('Ahşap Kasnaklı Pudra Çanta', 'Ahşap Burslu Pudra Çanta');
+update public.products set title = 'Ahşap Boncuk Saplı Burslu Çanta', description = 'Kahve ve bej tonlarında yelpaze desenli örgü; ahşap burslu ağız ve iri ahşap boncuk sap.' where title in ('Ahşap Boncuk Saplı Kasnak Çanta', 'Ahşap Boncuk Saplı Burslu Çanta');
+update public.products set title = 'Peluş Burslu Çanta', description = 'Vizon rengi uzun tüylü peluştan, ahşap burslu ağızlı; krem zincir askı ve yıldız süs.' where title in ('Tüylü Kasnak Çanta', 'Peluş Burslu Çanta');
+update public.products set title = 'Zincir Askılı Burslu Çanta', description = 'Bej rafya ipten kabartma örgü, ahşap burslu ağız ve kalın krem zincir askı.' where title in ('Zincir Askılı Kasnak Çanta', 'Zincir Askılı Burslu Çanta');
+update public.products set title = 'Krem Burslu Çanta', description = 'Krem deri rafyadan kabartma örgü, ahşap burslu ağız; desenli kısa zincir ve geniş bez askı.' where title in ('Krem Örgü Kasnak Çanta', 'Krem Burslu Çanta');
+update public.products set title = 'Ahşap Burslu Renkli Çanta', description = 'Pembe, kahve ve gri tonlarında rafya ipten örgü; ahşap burslu ağız ve taba deri askı.' where title in ('Ahşap Burslu Renkli Çanta', 'Ahşap Burslu Renkli Çanta');
+update public.products set title = 'Krem Örgü El Çantası', description = 'Krem makreme ipinden kabartma örgü, deri kaplı burslu zarif el çantası.' where title in ('Krem Örgü El Çantası', 'Krem Örgü El Çantası');
+update public.products set title = 'Su Dalgası Bordo Çanta', description = 'Bordo ve krem makreme ipinden su dalgası desenli örgü; zincir ve boncuk süslü askı.' where title in ('Bordo Dalgalı Omuz Çantası', 'Su Dalgası Bordo Çanta');
+update public.products set title = 'Kiremit File Çanta', description = 'Kiremit rengi rafya ipten file örgü, dalgalı ağız ve kalın altın rengi zincir sap.' where title in ('Kahverengi File Çanta', 'Kiremit File Çanta');
+update public.products set title = 'Deniz Çantası', description = 'Taba renkli rafya ipten file örgü, perçinli deri taban ve deri saplar. İçi geniş, denize de her güne de uygun.' where title in ('Deri Tabanlı File Çanta', 'Deniz Çantası');
+update public.products set title = 'Kahverengi Kapaklı Çanta', description = 'Kahverengi rafya ipten örgü gövde, deri kapak ve uzun askı; yanında küçük deri kılıfı.' where title in ('Kahverengi Kapaklı Çanta', 'Kahverengi Kapaklı Çanta');
+update public.products set title = 'Hardal Yarım Ay Çanta', description = 'Hardal rengi kağıt ip ve kordondan yarım ay çanta; krem kemer tokası ve askısıyla.' where title in ('Hardal Yarım Ay Çanta', 'Hardal Yarım Ay Çanta');
+update public.products set title = 'Örgü Telefon Çantası', description = 'Krem deri rafyadan kabartma örgü, kahverengi deri kapak ve çapraz askılı pratik telefon çantası.' where title in ('Örgü Telefon Çantası', 'Örgü Telefon Çantası');
+update public.products set title = 'Çiçek İşlemeli Yarım Ay Clutch', description = 'Kağıt ipten yarım ay gövde üzerine çiçek işlemeleri ve boncuklar; örgü bileklikli.' where title in ('Rafya Çiçekli Yarım Ay Clutch', 'Çiçek İşlemeli Yarım Ay Clutch');
+update public.products set title = 'Çilek Süslü Kabartma Çanta', description = 'Bej koton ipten kabartma (popcorn) örgü kova çanta; örgü çilek ve çiçek süsleriyle.' where title in ('Çilek Süslü Kabartma Çanta', 'Çilek Süslü Kabartma Çanta');
+update public.products set title = 'Çilek Desenli Beyaz Çanta', description = 'Beyaz koton ipten örgü; üzerinde minik çilek motifleri ve örgü çilek süs.' where title in ('Çilek Desenli Beyaz Çanta', 'Çilek Desenli Beyaz Çanta');
+update public.products set title = 'Çiçek Motifli Örgü Çanta', description = 'Pembe ve kahve çiçek motiflerinin birleştirilmesiyle koton ipten örülmüş, ahşap boncuk zincirli çanta.' where title in ('Çiçek Motifli Örgü Çanta', 'Çiçek Motifli Örgü Çanta');
+update public.products set title = 'Peluş Torba Çanta', description = 'Pudra pembe peluştan büzgülü torba çanta; deri bağcık ve askılı.' where title in ('Peluş Bohça Çanta', 'Peluş Torba Çanta');
+update public.products set title = 'Valentino Model Rafya Çanta (Kahve)', description = 'Kahve ve bej rafya ipten dalga desenli örgü; altın rengi toka, deri saplar ve askı.' where title in ('Dalga Desenli Örgü Çanta – Kahve', 'Valentino Model Rafya Çanta (Kahve)');
+update public.products set title = 'Valentino Model Rafya Çanta (Siyah & Sarı)', description = 'Siyah ve sarı rafya ipten dalga desenli örgü; altın rengi toka, püskül süs ve deri saplar.' where title in ('Dalga Desenli Örgü Çanta – Siyah & Sarı', 'Valentino Model Rafya Çanta (Siyah & Sarı)');
+update public.products set title = 'Valentino Model Rafya Çanta (Gri & Sarı)', description = 'Gri ve sarı rafya ipten dalga desenli örgü; altın rengi toka, deri saplar ve askı.' where title in ('Dalga Desenli Örgü Çanta – Gri & Sarı', 'Valentino Model Rafya Çanta (Gri & Sarı)');
+update public.products set title = 'Bambu Yuvarlak Çanta', description = 'Krem bambudan yuvarlak gövde, taba deri kapak, askı ve püskül.' where title in ('Hasır Yuvarlak Çanta', 'Bambu Yuvarlak Çanta');
+update public.products set title = 'Ahşap Boncuk Saplı Bambu Çanta', description = 'Bal rengi bambudan yuvarlak çanta, iri ahşap boncuklardan sap.' where title in ('Ahşap Boncuk Saplı Yuvarlak Çanta', 'Ahşap Boncuk Saplı Bambu Çanta');
+update public.products set title = 'Gri Çanta & Şapka Takımı', description = 'Gri tonlarında makreme ipinden örgü çanta ve fiyonklu yazlık şapka, takım olarak hazırlandı.' where title in ('Gri Çanta & Şapka Takımı', 'Gri Çanta & Şapka Takımı');
+update public.products set title = 'Büzgülü Örgü Çanta', description = 'Bej makreme ipinden örgü gövde, lacivert dalga şerit; ahşap boncuk ve püsküllü bağcık.' where title in ('Büzgülü Örgü Çanta', 'Büzgülü Örgü Çanta');
+update public.products set title = 'Çiçekli Örgü Omuz Çantası', description = 'Krem koton ipten örülmüş, rengârenk kabartma çiçeklerle süslenmiş ferah bir yaz çantası.' where title in ('Çiçekli Örgü Omuz Çantası', 'Çiçekli Örgü Omuz Çantası');
+update public.products set title = 'Hardal & Beyaz Plaj Çantası', description = 'Kordondan sarılarak yapılmış, ahşap boncuk detaylı plaj ve günlük çanta.' where title in ('Hardal & Beyaz Halat Çanta', 'Hardal & Beyaz Plaj Çantası');
+update public.products set title = 'Kağıt İp El Çantası', description = 'Kağıt ipten örülmüş, dokusu belirgin hardal tonlu el çantası.' where title in ('Hasır Örgü El Çantası', 'Kağıt İp El Çantası');
+update public.products set title = 'Mint Önlük Yelek', description = 'Su yeşili, kabartma desenli, fırfır kollu önlük yelek; yanları boncuklu bağcıklı.' where title in ('Mint Saç Örgüsü Bebek Yeleği', 'Mint Önlük Yelek');
+update public.products set title = 'Kapüşonlu Degrade Bebek Hırkası', description = 'Sarıdan somona degrade renkler; ponponlu kapüşon ve ahşap düğmeler.' where title in ('Kapüşonlu Üç Renk Bebek Hırkası', 'Kapüşonlu Degrade Bebek Hırkası');
+update public.products set title = 'Sarı Fırfırlı Bebek Hırkası', description = 'Yakalı, düğmeli ve dalga desenli fırfır etekli sarı örgü bebek hırkası.' where title in ('Sarı Fırfırlı Bebek Elbisesi', 'Sarı Fırfırlı Bebek Hırkası');
+update public.products set title = 'Krem & Mint Bebek Tulumu', description = 'Krem fırfırlı üst ve mint alttan oluşan, tek parça örgü bebek tulumu.' where title in ('Krem & Mint Bebek Takımı', 'Krem & Mint Bebek Tulumu');
+update public.products set title = 'Fiyonk Kapaklı Kordon Sepet', description = 'Pudra kordondan, fiyonk tutamaklı kapaklı yuvarlak sepet.' where title in ('Fiyonk Kapaklı Halat Sepet', 'Fiyonk Kapaklı Kordon Sepet');
+update public.products set title = 'Asılabilir Kordon Sepet', description = 'Havlupana ya da kapı koluna asılabilen, ahşap boncuk detaylı krem kordon sepet.' where title in ('Asılabilir Halat Sepet', 'Asılabilir Kordon Sepet');
+update public.products set title = 'Gri & Hardal Sepet Seti', description = 'Gri kordondan, hardal kenarlı oval sepetler; biri deri saplı kapaklı.' where title in ('Gri & Hardal Sepet Seti', 'Gri & Hardal Sepet Seti');
+update public.products set title = 'Burgulu Kulplu Kordon Sepet', description = 'Pudra kordondan, burgulu tutma yerli ve deri etiketli oval sepet.' where title in ('Kulplu Oval Halat Sepet', 'Burgulu Kulplu Kordon Sepet');
+update public.products set title = 'Kordon Sepet Seti', description = 'Püsküllü, kapaklı ve ahşap tutamaklı kordon sepetler; düzen ve dekor bir arada.' where title in ('Halat Sepet Seti', 'Kordon Sepet Seti');
+update public.products set title = 'Bambu Avize', description = 'Krem bambudan elde örülmüş, kubbe biçimli avize.' where title in ('Hasır Avize', 'Bambu Avize');
+update public.products set title = 'Bambu Ayna & Duvar Süsleri', description = 'Bambu çerçeveli ayna ve dantel desenli bambu duvar süsleri.' where title in ('Hasır Ayna & Duvar Süsleri', 'Bambu Ayna & Duvar Süsleri');
+update public.products set title = 'Dantel Kenarlı Runner', description = 'Duck kumaştan, geometrik dantel kenarlı uzun masa runnerı.' where title in ('Dantel Kenarlı Runner', 'Dantel Kenarlı Runner');
+update public.products set title = 'Fırfırlı Dikiş Makinesi Örtüsü', description = 'Duck kumaştan, zikzak şerit ve pilili fırfır kenarlı dikiş makinesi örtüsü.' where title in ('Fırfırlı Dikiş Makinesi Örtüsü', 'Fırfırlı Dikiş Makinesi Örtüsü');
+update public.products set title = 'Fırfırlı Ekose Runner', description = 'Gardenya kumaş üzerine pilili ekose fırfırlar ve renkli boncuklarla masa runnerı.' where title in ('Fırfırlı Ekose Runner', 'Fırfırlı Ekose Runner');
+
+-- Burgulu kulplar görünsün diye yeniden kırpılmış fotoğraflar
+update public.products set images = array['/products/burgulu-kulplu-sepet-1.webp', '/products/burgulu-kulplu-sepet-2.webp'] where title = 'Burgulu Kulplu Kordon Sepet';
+
+commit;
