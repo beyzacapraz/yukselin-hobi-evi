@@ -113,7 +113,7 @@ export default function ProductModal({ product, onClose }) {
                   <Icon name="send" /> Benzerini istiyorum
                 </a>
               </div>
-              <p className="modal-note hand">Bu parça daha önce yaptığımız işlerden. Benzerini farklı renk ya da ölçüde sizin için de hazırlayabiliriz.</p>
+              <p className="modal-note hand">Bu parça daha önce yaptığımız işlerden. Benzerini farklı renk ya da ölçüde hazırlayabiliriz; çok emek isteyen bazı modelleri ise yeniden yapamayabiliriz. Mesajla birlikte netleştirelim.</p>
             </div>
           </motion.div>
         </motion.div>

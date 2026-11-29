@@ -80,9 +80,16 @@ export default function Collection({ products, loading, onOpen }) {
               El emeğimizle, <em>sevgiyle</em>
             </Reveal>
           </div>
-          <Reveal as="p" className="collection-intro" delay={0.1}>
-            Yıllar içinde elde hazırladığımız parçalardan bir seçki. Neler yapabildiğimize dair fikir versin diye
-            paylaşıyoruz; beğendiğiniz bir modelin benzerini Instagram'dan isteyebilirsiniz.
+          <Reveal className="collection-intro" delay={0.1}>
+            <p>
+              Yıllar içinde elde hazırladığımız parçalardan bir seçki. Neler yapabildiğimize dair fikir versin diye
+              paylaşıyoruz; beğendiğiniz bir modelin benzerini Instagram'dan isteyebilirsiniz.
+            </p>
+            <p className="collection-note">
+              <strong>Not:</strong> Bazı parçalar uzun emek ve zaman isteyen, bir kez yapılmış işlerdir. Bu yüzden her
+              modeli yeniden yapamayabiliriz. İlgilendiğiniz ürünü Instagram'dan mesajla sorarsanız, neler
+              yapabileceğimizi birlikte netleştiririz.
+            </p>
           </Reveal>
         </div>
 
