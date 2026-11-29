@@ -85,8 +85,8 @@ const ITEMS = [
     'Krem fırfırlı hırka ve mint pantolondan oluşan örgü bebek takımı.'],
   ['cicekli-sac-bandanasi', 'Çiçekli Örgü Saç Bandanası', 'orgu', ['SAC-BANDANASI.jpeg'],
     'Bej file örgü üçgen bandana; kenarında lila ve beyaz örgü çiçekler.'],
-  ['motif-kenarli-orgu-sal', 'Motif Kenarlı Örgü Şal', 'orgu', [WA('11-29 at 23.46.01')],
-    'Vizon renkli örgü şal; bir kenarı rengârenk çiçek motifleriyle süslü.'],
+  ['motif-kenarli-orgu-sal', 'Punch Yastık Seti', 'yastik', [WA('11-29 at 23.46.01')],
+    'Gökkuşağı, güneş ve yaprak motifli punch yastıklar; yanında çiçek işlemeli yastık ve motif kenarlı örgü şal.'],
 
   // Punch
   ['punch-kasnak-duvar-seti', 'Punch Kasnak Duvar Seti', 'punch', ['punch.jpeg'],

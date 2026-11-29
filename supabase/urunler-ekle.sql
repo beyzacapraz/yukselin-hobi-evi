@@ -46,7 +46,7 @@ yeni (title, description, category, images, ord) as (values
   ('Kahverengi File Çanta', 'Kahverengi ipten file örgü, dalgalı ağız ve kalın altın rengi zincir sap.', 'canta', array['/products/kahverengi-file-canta-1.webp'], 20),
   ('Çiçekli Örgü Saç Bandanası', 'Bej file örgü üçgen bandana; kenarında lila ve beyaz örgü çiçekler.', 'orgu', array['/products/cicekli-sac-bandanasi-1.webp'], 19),
   ('Deri Tabanlı File Çanta', 'Taba renkli file örgü, perçinli deri taban ve deri saplar. İçi geniş, her gün kullanılacak bir çanta.', 'canta', array['/products/deri-tabanli-file-canta-1.webp', '/products/deri-tabanli-file-canta-2.webp', '/products/deri-tabanli-file-canta-3.webp'], 18),
-  ('Motif Kenarlı Örgü Şal', 'Vizon renkli örgü şal; bir kenarı rengârenk çiçek motifleriyle süslü.', 'orgu', array['/products/motif-kenarli-orgu-sal-1.webp'], 17),
+  ('Punch Yastık Seti', 'Gökkuşağı, güneş ve yaprak motifli punch yastıklar; yanında çiçek işlemeli yastık ve motif kenarlı örgü şal.', 'yastik', array['/products/motif-kenarli-orgu-sal-1.webp'], 17),
   ('Kahverengi Kapaklı Çanta', 'Kahverengi örgü gövde, deri kapak ve uzun askı; yanında küçük deri kılıfı.', 'canta', array['/products/kahverengi-kapakli-canta-1.webp'], 16),
   ('Hardal Yarım Ay Çanta', 'Hardal rengi kağıt ipten yarım ay çanta; krem kemer tokası ve askısıyla.', 'canta', array['/products/hardal-yarim-ay-canta-1.webp'], 15),
   ('Örgü Telefon Çantası', 'Krem kabartma örgü, kahverengi deri kapak ve çapraz askılı pratik telefon çantası.', 'canta', array['/products/orgu-telefon-cantasi-1.webp', '/products/orgu-telefon-cantasi-2.webp'], 14),
