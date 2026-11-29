@@ -1,12 +1,53 @@
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { CATEGORIES } from '../config'
+import { scrollToId } from '../lib/scroll'
 import ProductCard from './ProductCard'
+import Icon from './Icon'
 import Reveal from './Reveal'
 import Leaf from './Leaf'
 
+const PAGE_SIZE = 12
+
+// 1 … 4 5 6 … 9 gibi kısaltılmış sayfa listesi
+function pageList(page, total) {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1)
+  const pages = new Set([1, total, page - 1, page, page + 1].filter((p) => p >= 1 && p <= total))
+  const sorted = [...pages].sort((a, b) => a - b)
+  return sorted.flatMap((p, i) => (i && p - sorted[i - 1] > 1 ? ['…', p] : [p]))
+}
+
+function Pagination({ page, total, onChange }) {
+  if (total <= 1) return null
+  return (
+    <nav className="pagination" aria-label="Sayfalar">
+      <button className="page-btn" onClick={() => onChange(page - 1)} disabled={page === 1} aria-label="Önceki sayfa">
+        <Icon name="left" size={18} />
+      </button>
+      {pageList(page, total).map((p, i) =>
+        p === '…' ? (
+          <span key={`gap${i}`} className="page-gap">…</span>
+        ) : (
+          <button
+            key={p}
+            className={`page-btn ${p === page ? 'is-active' : ''}`}
+            onClick={() => onChange(p)}
+            aria-current={p === page ? 'page' : undefined}
+          >
+            {p}
+          </button>
+        ),
+      )}
+      <button className="page-btn" onClick={() => onChange(page + 1)} disabled={page === total} aria-label="Sonraki sayfa">
+        <Icon name="right" size={18} />
+      </button>
+    </nav>
+  )
+}
+
 export default function Collection({ products, loading, onOpen }) {
   const [active, setActive] = useState('all')
+  const [page, setPage] = useState(1)
 
   // Sadece ürünü olan kategoriler gösterilir
   const chips = useMemo(() => {
@@ -14,7 +55,19 @@ export default function Collection({ products, loading, onOpen }) {
     return [{ id: 'all', label: 'Tümü' }, ...CATEGORIES.filter((c) => used.has(c.id))]
   }, [products])
 
-  const visible = active === 'all' ? products : products.filter((p) => p.category === active)
+  const filtered = active === 'all' ? products : products.filter((p) => p.category === active)
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
+  const current = Math.min(page, totalPages)
+  const visible = filtered.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE)
+
+  const selectCategory = (id) => {
+    setActive(id)
+    setPage(1)
+  }
+  const goToPage = (p) => {
+    setPage(p)
+    scrollToId('portfolyo')
+  }
 
   return (
     <section className="collection" id="portfolyo">
@@ -40,7 +93,7 @@ export default function Collection({ products, loading, onOpen }) {
               role="tab"
               aria-selected={active === c.id}
               className={`chip ${active === c.id ? 'is-active' : ''}`}
-              onClick={() => setActive(c.id)}
+              onClick={() => selectCategory(c.id)}
             >
               {active === c.id && (
                 <motion.span layoutId="chip-pill" className="chip-pill" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
@@ -59,13 +112,16 @@ export default function Collection({ products, loading, onOpen }) {
         ) : visible.length === 0 ? (
           <p className="empty hand">Yakında burada yeni parçalar olacak…</p>
         ) : (
-          <motion.div className="grid" layout>
-            <AnimatePresence mode="popLayout">
-              {visible.map((p, i) => (
-                <ProductCard key={p.id} product={p} index={i} onOpen={onOpen} />
-              ))}
-            </AnimatePresence>
-          </motion.div>
+          <>
+            <motion.div className="grid" layout>
+              <AnimatePresence mode="popLayout">
+                {visible.map((p, i) => (
+                  <ProductCard key={p.id} product={p} index={i} onOpen={onOpen} />
+                ))}
+              </AnimatePresence>
+            </motion.div>
+            <Pagination page={current} total={totalPages} onChange={goToPage} />
+          </>
         )}
       </div>
     </section>

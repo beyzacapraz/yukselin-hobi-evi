@@ -41,3 +41,7 @@ GitHub repo ayarlarında `SUPABASE_URL` ve `SUPABASE_ANON_KEY` secret'larını e
 ## Görseller
 `npm run images` — `raw/` klasöründeki logo/Instagram görsellerinden ve eski projedeki fotoğraflardan
 `public/brand` ve `public/seed` altına optimize WebP üretir (tek seferlik).
+
+`node scripts/import-products.mjs` — kök dizindeki `products/` klasöründeki telefon fotoğraflarını
+`public/products` altına WebP olarak yazar ve ürünleri ekleyen `supabase/urunler-ekle.sql` dosyasını üretir
+(tek seferlik toplu ekleme; SQL Editor'da çalıştırılır).

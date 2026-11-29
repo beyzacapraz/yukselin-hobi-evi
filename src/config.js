@@ -10,11 +10,12 @@ export const SITE = {
 
 export const CATEGORIES = [
   { id: 'canta', label: 'Çanta' },
+  { id: 'orgu', label: 'Örgü İşleri' }, // bebek yeleği, hırka, bere, atkı, şal
   { id: 'punch', label: 'Punch' },
   { id: 'nakis', label: 'Nakış' },
-  { id: 'bebek', label: 'Bebek Yeleği' },
+  { id: 'yastik', label: 'Yastık' },
   { id: 'sepet', label: 'Sepet' },
-  { id: 'sapka', label: 'Şapka & Atkı' },
+  { id: 'sapka', label: 'Şapka' },
   { id: 'dekor', label: 'Ev & Dekor' },
 ]
 
