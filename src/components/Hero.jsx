@@ -153,7 +153,7 @@ export default function Hero({ products, onOpen }) {
         transition={{ delay: 1.8 }}
         aria-label="Aşağı kaydır"
       >
-        <span className="hand">kaydır</span>
+        <span className="hand">Kaydır</span>
         <Icon name="down" />
       </motion.button>
     </section>

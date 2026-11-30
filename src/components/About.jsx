@@ -31,14 +31,14 @@ export default function About() {
             <motion.div className="polaroid-img" {...photoReveal()}>
               <img src="/brand/yuksel.webp" alt="Yüksel, deniz kenarında bir kediyle" loading="lazy" />
             </motion.div>
-            <figcaption className="hand">deniz, kedi ve yeni bir fikir…</figcaption>
+            <figcaption className="hand">Deniz, kedi ve yeni bir fikir…</figcaption>
           </motion.figure>
           <motion.figure className="polaroid small" style={{ y: smallY }} {...frame}>
             <span className="tape" />
             <motion.div className="polaroid-img" {...photoReveal(0.25)}>
               <img src="/brand/sergi.webp" alt="Yüksel, el emeği ürünlerinin sergilendiği masanın önünde" loading="lazy" />
             </motion.div>
-            <figcaption className="hand">sergiden bir an</figcaption>
+            <figcaption className="hand">Sergiden bir an</figcaption>
           </motion.figure>
         </div>
 

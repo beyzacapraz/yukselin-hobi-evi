@@ -42,7 +42,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {SITE.name} · {SITE.tagline}
             <br />
-            <span className="hand">her ilmekte biraz sevgi</span>
+            <span className="hand">Her ilmekte biraz sevgi</span>
           </p>
         </div>
       </div>
