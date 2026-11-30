@@ -566,23 +566,9 @@
   margin-top: 10px;
 }
 .collection-intro {
-  max-width: 440px;
+  max-width: 420px;
   margin: 0;
   color: var(--ink-soft);
-}
-.collection-intro p {
-  margin: 0;
-}
-.collection-note {
-  margin-top: 12px !important;
-  padding: 10px 14px;
-  border-left: 3px solid var(--mustard);
-  border-radius: 0 12px 12px 0;
-  background: color-mix(in srgb, var(--mustard) 12%, transparent);
-  font-size: 0.92rem;
-}
-.collection-note strong {
-  color: var(--ink);
 }
 .chips {
   display: flex;
