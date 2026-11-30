@@ -41,7 +41,7 @@ export default function HowToBuy() {
           >
             <motion.img src="/brand/atolye.webp" alt="Duvardaki ağaç resmi ve makrome baykuş" loading="lazy" style={{ y: imgY }} />
           </motion.div>
-          <p className="howto-caption hand">atölyemizin duvarından ♡</p>
+          <p className="howto-caption hand">Atölyemizin duvarından ♡</p>
         </div>
 
         <div>
