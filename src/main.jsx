@@ -2,6 +2,7 @@ import { StrictMode, lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
+import { Analytics } from '@vercel/analytics/react'
 import Home from './pages/Home'
 import './styles/global.css'
 
@@ -24,6 +25,10 @@ createRoot(document.getElementById('root')).render(
           />
         </Routes>
       </BrowserRouter>
+      {/* Ziyaret istatistikleri (Vercel Analytics). Admin paneli sayılmaz. */}
+      <Analytics
+        beforeSend={(event) => (new URL(event.url).pathname.startsWith('/admin') ? null : event)}
+      />
     </MotionConfig>
   </StrictMode>,
 )
